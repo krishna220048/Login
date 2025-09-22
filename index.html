@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="main_container">
+        <h1>Login</h1>
+        <form id="loginForm">
+          <div class="input_box">
+            <input type="email" name="email" id="email" required />
+            <label for="email">Email</label>
+          </div>
+          <div class="input_box">
+            <input type="password" name="password" id="password" required />
+            <label for="password">Password</label>
+          </div>
+
+          <div class="forgot">
+            <a href="#">Forgot Your Password?</a>
+          </div>
+
+          <button type="submit">Login</button>
+
+          <div class="signup">
+            <a href="#">Signup</a>
+          </div>
+        </form>
+      </div>
+
+      <div class="animation">
+        <script>
+          for (let i = 0; i < 50; i++) {
+            document.write(`<span style="--i:${i}"></span>`);
+          }
+        </script>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
